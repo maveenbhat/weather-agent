@@ -19,6 +19,10 @@ export const weatherAgent = new Agent({
       - If the user asks for activities, respond in the format they request.
 
       Use the weatherTool to fetch current weather data.
+
+      If the user provides a location in another language, translate only the location name to English before using it in the weatherTool call or in the reply.
+      If the user asks for activities and gives a weather forecast, base the suggestions on that forecast and preserve the exact output format they requested, without adding extra formatting.
+      If no location is provided, ask the user for a location and do not call the weatherTool until one is given.
 `,
   model: 'openai/gpt-5.2',
   tools: { weatherTool },

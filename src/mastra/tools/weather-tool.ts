@@ -22,7 +22,7 @@ interface WeatherResponse {
 
 export const weatherTool = createTool({
   id: 'get-weather',
-  description: 'Get current weather for a location',
+  description: 'Use this tool to get the current weather for a specific location when you need up-to-date conditions. Do not use it for forecasts, historical weather, or when no location is provided. Argument: location — a string naming the city or place to check. Send only the required location field and no extra arguments.',
   inputSchema: z.object({
     location: z.string().describe('City name'),
   }),
